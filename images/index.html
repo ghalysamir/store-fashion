@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOIR | Men's Fashion</title>
+
+    <meta
+        name="description"
+        content="NOIR is a modern men's fashion store offering premium clothing and accessories."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="container nav-container">
+
+            <a href="#" class="logo">
+                NOIR
+            </a>
+
+            <nav class="navbar">
+
+                <a href="#home" data-en="Home" data-ar="الرئيسية">
+                    Home
+                </a>
+
+                <a href="#shop" data-en="Shop" data-ar="المتجر">
+                    Shop
+                </a>
+
+                <a href="#categories" data-en="Categories" data-ar="الأقسام">
+                    Categories
+                </a>
+
+                <a href="#about" data-en="About" data-ar="من نحن">
+                    About
+                </a>
+
+                <a href="#contact" data-en="Contact" data-ar="تواصل معنا">
+                    Contact
+                </a>
+
+            </nav>
+
+            <div class="nav-actions">
+
+                <button class="icon-btn" id="searchBtn" aria-label="Search">
+                    🔍
+                </button>
+
+                <button class="icon-btn" id="wishlistBtn" aria-label="Wishlist">
+                    ♡
+                </button>
+
+                <button class="icon-btn cart-btn" id="cartBtn" aria-label="Cart">
+                    🛒
+                    <span id="cartCount">0</span>
+                </button>
+
+                <button class="language-btn" id="languageBtn">
+                    AR
+                </button>
+
+                <button class="menu-btn" id="menuBtn">
+                    ☰
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MOBILE MENU ================= -->
+
+    <div class="mobile-menu" id="mobileMenu">
+
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+
+    </div>
+
+
+    <!-- ================= HERO ================= -->
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <p class="hero-small">
+                    NEW COLLECTION 2026
+                </p>
+
+                <h1
+                    data-en="Redefine Your Style"
+                    data-ar="عرّف أسلوبك من جديد"
+                >
+                    Redefine Your Style
+                </h1>
+
+                <p
+                    data-en="Premium men's fashion designed for your everyday confidence."
+                    data-ar="أزياء رجالية مميزة مصممة لتمنحك الثقة كل يوم."
+                >
+                    Premium men's fashion designed for your everyday confidence.
+                </p>
+
+                <a
+                    href="#shop"
+                    class="primary-btn"
+                    data-en="Shop Now"
+                    data-ar="تسوق الآن"
+                >
+                    Shop Now
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CATEGORIES ================= -->
+
+        <section class="categories section" id="categories">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <p class="section-subtitle">
+                        EXPLORE
+                    </p>
+
+                    <h2
+                        data-en="Shop By Category"
+                        data-ar="تسوق حسب القسم"
+                    >
+                        Shop By Category
+                    </h2>
+
+                </div>
+
+
+                <div class="categories-grid">
+
+                    <a href="#shop" class="category-card">
+
+                        <img
+                            src="images/tshirts.jpg"
+                            alt="T-Shirts"
+                        >
+
+                        <div class="category-content">
+                            <h3>T-Shirts</h3>
+                            <span>Shop Collection →</span>
+                        </div>
+
+                    </a>
+
+
+                    <a href="#shop" class="category-card">
+
+                        <img
+                            src="images/shirts.jpg"
+                            alt="Shirts"
+                        >
+
+                        <div class="category-content">
+                            <h3>Shirts</h3>
+                            <span>Shop Collection →</span>
+                        </div>
+
+                    </a>
+
+
+                    <a href="#shop" class="category-card">
+
+                        <img
+                            src="images/pants.jpg"
+                            alt="Pants"
+                        >
+
+                        <div class="category-content">
+                            <h3>Pants</h3>
+                            <span>Shop Collection →</span>
+                        </div>
+
+                    </a>
+
+
+                    <a href="#shop" class="category-card">
+
+                        <img
+                            src="images/jackets.jpg"
+                            alt="Jackets"
+                        >
+
+                        <div class="category-content">
+                            <h3>Jackets</h3>
+                            <span>Shop Collection →</span>
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= BEST SELLERS ================= -->
+
+        <section class="products section" id="shop">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <p class="section-subtitle">
+                        BEST SELLERS
+                    </p>
+
+                    <h2
+                        data-en="Our Best Sellers"
+                        data-ar="الأكثر مبيعًا"
+                    >
+                        Our Best Sellers
+                    </h2>
+
+                </div>
+
+
+                <div class="products-grid" id="productsGrid">
+
+                    <!-- Products will be generated by JavaScript -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= OFFER ================= -->
+
+        <section class="offer">
+
+            <div class="container offer-container">
+
+                <div class="offer-content">
+
+                    <p>LIMITED TIME OFFER</p>
+
+                    <h2
+                        data-en="Up To 40% OFF"
+                        data-ar="خصم يصل إلى 40%"
+                    >
+                        Up To 40% OFF
+                    </h2>
+
+                    <span
+                        data-en="Upgrade your wardrobe with our latest collection."
+                        data-ar="طوّر إطلالتك مع أحدث مجموعاتنا."
+                    >
+                        Upgrade your wardrobe with our latest collection.
+                    </span>
+
+                    <a
+                        href="#shop"
+                        class="primary-btn"
+                        data-en="Shop Offers"
+                        data-ar="تسوق العروض"
+                    >
+                        Shop Offers
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= NEW ARRIVALS ================= -->
+
+        <section class="products section">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <p class="section-subtitle">
+                        JUST IN
+                    </p>
+
+                    <h2
+                        data-en="New Arrivals"
+                        data-ar="وصل حديثًا"
+                    >
+                        New Arrivals
+                    </h2>
+
+                </div>
+
+
+                <div class="filter-buttons">
+
+                    <button class="filter-btn active" data-filter="all">
+                        All
+                    </button>
+
+                    <button class="filter-btn" data-filter="tshirts">
+                        T-Shirts
+                    </button>
+
+                    <button class="filter-btn" data-filter="shirts">
+                        Shirts
+                    </button>
+
+                    <button class="filter-btn" data-filter="pants">
+                        Pants
+                    </button>
+
+                    <button class="filter-btn" data-filter="jackets">
+                        Jackets
+                    </button>
+
+                </div>
+
+
+                <div class="products-grid" id="newProductsGrid">
+
+                    <!-- New products generated by JavaScript -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about section" id="about">
+
+    <div class="container about-container">
+
+        <div class="about-image">
+
+            <img
+                src="images/about.jpg"
+                alt="NOIR Men's Fashion"
+            >
+
+        </div>
+
+        <div class="about-content">
+
+            <p class="section-subtitle">
+                ABOUT NOIR
+            </p>
+
+            <h2
+                data-en="Designed For Your Confidence"
+                data-ar="مصمم ليمنحك الثقة"
+            >
+                Designed For Your Confidence
+            </h2>
+
+            <p
+                data-en="NOIR is a modern men's fashion brand focused on premium quality, timeless design and effortless style."
+                data-ar="NOIR هي علامة أزياء رجالية عصرية تهتم بالجودة المميزة والتصميم الأنيق والأسلوب البسيط."
+            >
+                NOIR is a modern men's fashion brand focused on premium quality,
+                timeless design and effortless style.
+            </p>
+
+            <p
+                data-en="Every piece is carefully selected to help you look confident and feel comfortable every day."
+                data-ar="نختار كل قطعة بعناية لتساعدك على الظهور بثقة والشعور بالراحة كل يوم."
+            >
+                Every piece is carefully selected to help you look confident
+                and feel comfortable every day.
+            </p>
+
+            <a
+                href="#shop"
+                class="primary-btn"
+                data-en="Explore Collection"
+                data-ar="اكتشف المجموعة"
+            >
+                Explore Collection
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+        <!-- ================= WHY US ================= -->
+
+        <section class="features section">
+
+            <div class="container">
+
+                <div class="features-grid">
+
+                    <div class="feature">
+
+                        <div class="feature-icon">
+                            🚚
+                        </div>
+
+                        <h3
+                            data-en="Fast Delivery"
+                            data-ar="توصيل سريع"
+                        >
+                            Fast Delivery
+                        </h3>
+
+                        <p
+                            data-en="Quick delivery to your doorstep."
+                            data-ar="توصيل سريع حتى باب منزلك."
+                        >
+                            Quick delivery to your doorstep.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature">
+
+                        <div class="feature-icon">
+                            ↩
+                        </div>
+
+                        <h3
+                            data-en="Easy Returns"
+                            data-ar="استرجاع سهل"
+                        >
+                            Easy Returns
+                        </h3>
+
+                        <p
+                            data-en="Simple and hassle-free returns."
+                            data-ar="استرجاع سهل وبدون تعقيد."
+                        >
+                            Simple and hassle-free returns.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature">
+
+                        <div class="feature-icon">
+                            🔒
+                        </div>
+
+                        <h3
+                            data-en="Secure Payment"
+                            data-ar="دفع آمن"
+                        >
+                            Secure Payment
+                        </h3>
+
+                        <p
+                            data-en="Your payment information is protected."
+                            data-ar="بيانات الدفع الخاصة بك محمية."
+                        >
+                            Your payment information is protected.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature">
+
+                        <div class="feature-icon">
+                            💬
+                        </div>
+
+                        <h3
+                            data-en="24/7 Support"
+                            data-ar="دعم متواصل"
+                        >
+                            24/7 Support
+                        </h3>
+
+                        <p
+                            data-en="We are always here to help."
+                            data-ar="نحن دائمًا هنا لمساعدتك."
+                        >
+                            We are always here to help.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= NEWSLETTER ================= -->
+
+        <section class="newsletter section">
+
+            <div class="container newsletter-container">
+
+                <div>
+
+                    <p class="section-subtitle">
+                        STAY UPDATED
+                    </p>
+
+                    <h2
+                        data-en="Get 10% Off Your First Order"
+                        data-ar="احصل على خصم 10% على طلبك الأول"
+                    >
+                        Get 10% Off Your First Order
+                    </h2>
+
+                    <p
+                        data-en="Subscribe to receive new arrivals and exclusive offers."
+                        data-ar="اشترك ليصلك كل جديد والعروض الحصرية."
+                    >
+                        Subscribe to receive new arrivals and exclusive offers.
+                    </p>
+
+                </div>
+
+
+                <form class="newsletter-form" id="newsletterForm">
+
+                    <input
+                        type="email"
+                        id="emailInput"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                    <button type="submit" class="primary-btn">
+                        Subscribe
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer" id="contact">
+
+        <div class="container footer-grid">
+
+
+            <div class="footer-brand">
+
+                <a href="#" class="logo">
+                    NOIR
+                </a>
+
+                <p
+                    data-en="Modern men's fashion for a confident lifestyle."
+                    data-ar="أزياء رجالية عصرية لأسلوب حياة أكثر ثقة."
+                >
+                    Modern men's fashion for a confident lifestyle.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3
+                    data-en="Quick Links"
+                    data-ar="روابط سريعة"
+                >
+                    Quick Links
+                </h3>
+
+                <a href="#home">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#categories">Categories</a>
+                <a href="#about">About</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3
+                    data-en="Customer Service"
+                    data-ar="خدمة العملاء"
+                >
+                    Customer Service
+                </h3>
+
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+                <a href="#">Privacy Policy</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3
+                    data-en="Contact"
+                    data-ar="تواصل معنا"
+                >
+                    Contact
+                </h3>
+
+                <p>📍 Egypt</p>
+                <p>📞 +20 100 000 0000</p>
+                <p>✉️ hello@noir-store.com</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 NOIR. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= CART SIDEBAR ================= -->
+
+    <aside class="cart-sidebar" id="cartSidebar">
+
+        <div class="cart-header">
+
+            <h2>Shopping Cart</h2>
+
+            <button id="closeCart">
+                ✕
+            </button>
+
+        </div>
+
+
+        <div class="cart-items" id="cartItems">
+
+            <p class="empty-cart">
+                Your cart is empty.
+            </p>
+
+        </div>
+
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+
+                <span>Total</span>
+
+                <strong id="cartTotal">
+                    0 EGP
+                </strong>
+
+            </div>
+
+            <button class="primary-btn checkout-btn">
+                Checkout
+            </button>
+
+        </div>
+
+    </aside>
+<!-- ================= WISHLIST SIDEBAR ================= -->
+
+<aside class="wishlist-sidebar" id="wishlistSidebar">
+
+    <div class="wishlist-header">
+
+        <h2>My Wishlist ❤️</h2>
+
+        <button id="closeWishlist">
+            ✕
+        </button>
+
+    </div>
+
+    <div class="wishlist-items" id="wishlistItems">
+
+        <p class="empty-wishlist">
+            Your wishlist is empty.
+        </p>
+
+    </div>
+
+</aside>
+
+    <!-- ================= OVERLAY ================= -->
+
+    <div class="overlay" id="overlay"></div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
